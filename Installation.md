@@ -1,10 +1,8 @@
-# Preamble
+# Prerequisites
 
 It is recommended that Ktisis be deployed within its own Project within a GCP account.
 
 Ktisis is designed to use the default VPC of the Project that it is installed in.
-
-# Prerequisites
 
 Ktisis requires that the following API's be enabled within its Project:
 
